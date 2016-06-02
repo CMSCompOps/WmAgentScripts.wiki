@@ -19,6 +19,7 @@ Options:
 + '-f', '--file', help='Text file with a list of wokflows. If this option is used, the same settings will be applied to all workflows', dest='file'
 + '-w', '--workflow', help='Workflow Name', dest='workflow'
 + '-e', '--era', help='Acquistion era', dest='era'
++ "--procstr", dest="procstring", help="Overrides Processing String with a single string"
 
 Tested with the following command:
 python assign.py --test -w mcremone_SUS-RunIISpring16MiniAODv2-Backfill-00004_00005_v0__160524_213511_1964 -lfn /store/backfill
