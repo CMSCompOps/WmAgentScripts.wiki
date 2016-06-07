@@ -25,3 +25,7 @@ Tested with the following command:
 python assign.py --test -w mcremone_SUS-RunIISpring16MiniAODv2-Backfill-00004_00005_v0__160524_213511_1964 -lfn /store/backfill
 
 The --test option makes it so the workflow isn't actually assigned, but the script prints all of the parameters it would have used to assign it.
+
+# Setting Memory and MaxRSS
+Can use the -m or --memory option in reject.py or resubmit.py to set the new maximum memory for the workflow. If this option is not used, then the memory of the workflow is not changed.
+MaxRSS will then be set by the request manager client to Memory*1024 at assignment.
