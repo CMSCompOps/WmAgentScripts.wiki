@@ -1,12 +1,13 @@
 # vocms0272
-1. ## [/afs/cern.ch/user/c/cmsunified/mon/unified_component_monitor.sh]
-()
+1. ### unified_component_monitor.sh
 
-2. ## [/data/unified/WmAgentScripts/credentials.sh create](https://github.com/CMSCompOps/WmAgentScripts/blob/master/sync.sh)
-sync.sh is used to sync the github changes to the vo machine.
+2. ### [sync.sh](https://github.com/CMSCompOps/WmAgentScripts/blob/master/sync.sh)
+this script is used to sync the github repository changes to the vo machine.
 
-3. ## [/data/unified/WmAgentScripts/clearcycle.sh]
-(https://github.com/CMSCompOps/WmAgentScripts/blob/master/clearcycle.sh)
+3. ### [credentials.sh](https://github.com/CMSCompOps/WmAgentScripts/blob/master/credentials.sh)
+this script makes the variables for the cookies like jira, mcm, and user proxy in the /tmp folder.
+
+4. ## [clearcycle.sh](https://github.com/CMSCompOps/WmAgentScripts/blob/master/clearcycle.sh)
 
 /data/unified/WmAgentScripts/errorcycle.sh &> /dev/null
 /data/unified/WmAgentScripts/toperrorcycle.sh &> /dev/null
