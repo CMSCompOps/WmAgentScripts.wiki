@@ -101,3 +101,17 @@ This script checks and set a lock and runs **remainor** module with number of si
 This script cleans the logs in the _local_, _cache_ and _html_ directories.
 
 ## vocms0269
+
+### 1. [sync.sh](https://github.com/CMSCompOps/WmAgentScripts/blob/master/sync.sh)
+This script is used to _sync_ the Github repository changes to the vo machine.
+
+### 2. [credentials.sh](https://github.com/CMSCompOps/WmAgentScripts/blob/master/credentials.sh)
+This script makes the variables for the **cookies** like _jira_, _mcm_, and _user proxy_ in the /tmp folder.
+
+### 3. [cWrap.sh Unified/cachor.py](https://github.com/CMSCompOps/WmAgentScripts/blob/master/cWrap.sh)
+This script runs the **cachor** module.
+
+### 4. [cWrap.sh Unified/stuckor.py](https://github.com/CMSCompOps/WmAgentScripts/blob/master/cWrap.sh)
+This script runs the **stuckor** module.
+
+### 5. [assigncycle.sh]()
