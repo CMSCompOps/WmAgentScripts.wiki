@@ -1,9 +1,13 @@
 # vocms0272
-/afs/cern.ch/user/c/cmsunified/mon/unified_component_monitor.sh &> /dev/null
+1. ## [/afs/cern.ch/user/c/cmsunified/mon/unified_component_monitor.sh]
+()
 
-[/data/unified/WmAgentScripts/credentials.sh create &> /dev/null](https://github.com/CMSCompOps/WmAgentScripts/blob/master/sync.sh)
+2. ## [/data/unified/WmAgentScripts/credentials.sh create](https://github.com/CMSCompOps/WmAgentScripts/blob/master/sync.sh)
+sync.sh is used to sync the github changes to the vo machine.
 
-/data/unified/WmAgentScripts/clearcycle.sh &> /dev/null
+3. ## [/data/unified/WmAgentScripts/clearcycle.sh]
+(https://github.com/CMSCompOps/WmAgentScripts/blob/master/clearcycle.sh)
+
 /data/unified/WmAgentScripts/errorcycle.sh &> /dev/null
 /data/unified/WmAgentScripts/toperrorcycle.sh &> /dev/null
 /data/unified/WmAgentScripts/cWrap.sh Unified/messagor.py
