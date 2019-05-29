@@ -40,7 +40,7 @@ This script checks and sets a lock and runs **checkor** module with _--update_ p
 [checking workflows that have not completed yet](https://github.com/CMSCompOps/WmAgentScripts/blob/master/Unified/checkor.py#L92)
 
 ### 5. [runerrorcycle.sh](https://github.com/CMSCompOps/WmAgentScripts/blob/master/runerrorcycle.sh)
-This script checks and sets a lock and runs **showError** module with _--ongoing_ parameter.
+This script checks and sets a lock and runs **showError** module with _--ongoing_ (Retrieve for all ongoing) parameter.
 
 ### 6. [cleanlog.sh](https://github.com/CMSCompOps/WmAgentScripts/blob/master/cleanlog.sh)
 This script cleans the logs in the _local_, _cache_ and _html_ directories. 
