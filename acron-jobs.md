@@ -33,9 +33,11 @@ This script makes the variables for the **cookies** like _jira_, _mcm_, and _use
 
 ### 3. [postcycle-strict.sh](https://github.com/CMSCompOps/WmAgentScripts/blob/master/postcycle-strict.sh)
 This script checks and sets a lock and runs **checkor** module with _--strict_ parameter.
+[checking workflows that freshly completed](https://github.com/CMSCompOps/WmAgentScripts/blob/master/Unified/checkor.py#L87)
 
 ### 4. [postcycle-update.sh](https://github.com/CMSCompOps/WmAgentScripts/blob/master/postcycle-update.sh)
 This script checks and sets a lock and runs **checkor** module with _--update_ parameter.
+[checking workflows that have not completed yet](https://github.com/CMSCompOps/WmAgentScripts/blob/master/Unified/checkor.py#L92)
 
 ### 5. [runerrorcycle.sh](https://github.com/CMSCompOps/WmAgentScripts/blob/master/runerrorcycle.sh)
 This script checks and sets a lock and runs **showError** module with _--ongoing_ parameter.
