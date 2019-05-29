@@ -80,7 +80,24 @@ This script is used to _sync_ the Github repository changes to the vo machine.
 This script makes the variables for the **cookies** like _jira_, _mcm_, and _user proxy_ in the /tmp folder.
 
 ### 3. [precycle.sh](https://github.com/CMSCompOps/WmAgentScripts/blob/master/precycle.sh)
-This scripts checks and sets a lock and runs **transferor** and **stagor** modules. 
+This script checks and sets a lock and runs **transferor** and **stagor** modules. 
 
 ### 4. [postcycle-review-recovering.sh](https://github.com/CMSCompOps/WmAgentScripts/blob/master/postcycle-review-recovering.sh)
-This scripts checks and sets a lock and runs **checkor** with _--review_ parameter
+This script checks and sets a lock and runs **checkor** module with _--review_ parameter. [Look at the workflows that have already completed and had required actions](https://github.com/CMSCompOps/WmAgentScripts/blob/master/Unified/checkor.py#L98)
+
+### 5. [shortcycle.sh](https://github.com/CMSCompOps/WmAgentScripts/blob/master/shortcycle.sh)
+This script checks and sets a lock and runs **equalizor** and **addHoc** modules.
+
+### 6. [subscribecycle.sh](https://github.com/CMSCompOps/WmAgentScripts/blob/master/subscribecycle.sh)
+This script checks and sets a lock and runs **subscribor** module.
+
+### 7. [viewcycle.sh](https://github.com/CMSCompOps/WmAgentScripts/blob/master/viewcycle.sh)
+This script checks and sets a lock and runs **htmlor** module.
+
+### 8. [remainingcycle.sh](https://github.com/CMSCompOps/WmAgentScripts/blob/master/remainingcycle.sh)
+This script checks and set a lock and runs **remainor** module with number of site to parse as 5.
+
+### 9. [cleanlog.sh](https://github.com/CMSCompOps/WmAgentScripts/blob/master/cleanlog.sh)
+This script cleans the logs in the _local_, _cache_ and _html_ directories.
+
+## vocms0269
