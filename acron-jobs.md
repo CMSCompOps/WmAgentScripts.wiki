@@ -47,4 +47,11 @@ This script cleans the logs in the _local_, _cache_ and _html_ directories.
 
 ## vocms0274
 
-### 
+### No acronjobs except clearing logs.
+
+## vocms0275
+
+### 1. [chechmem.sh](https://github.com/CMSCompOps/WmAgentScripts/blob/master/checkmem.sh)
+This script saves memory used by all machines(0268,0269,0272,0273,0274,0275) and saves in '/data/unified/www/logs/checkmem/' directory.
+
+### 2. 
