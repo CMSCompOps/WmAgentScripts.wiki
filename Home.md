@@ -5,11 +5,11 @@ Structured documentation will be added in series of wiki.
 1. [CompOpsPR twiki page](https://twiki.cern.ch/twiki/bin/view/CMS/CompOpsProductionReprocessing)
 
 2. Responsibilities
-* [L3](https://twiki.cern.ch/twiki/bin/view/CMS/CompOpsPRL3Responsibilities)
-* [Workflow Traffic Controler](https://twiki.cern.ch/twiki/bin/view/CMS/CompOpsPRWorkflowTrafficController)
-* [Agent Doc](https://twiki.cern.ch/twiki/bin/view/CMS/CompOpsPRAgentDoc)
-* [Unified Officer](https://twiki.cern.ch/twiki/bin/view/CMS/CompOpsPRUnifiedOfficer)
-* [Operation Support](https://twiki.cern.ch/twiki/bin/view/CMS/CompOpsPROperationSupport)
+   * [L3](https://twiki.cern.ch/twiki/bin/view/CMS/CompOpsPRL3Responsibilities)
+   * [Workflow Traffic Controler](https://twiki.cern.ch/twiki/bin/view/CMS/CompOpsPRWorkflowTrafficController)
+   * [Agent Doc](https://twiki.cern.ch/twiki/bin/view/CMS/CompOpsPRAgentDoc)
+   * [Unified Officer](https://twiki.cern.ch/twiki/bin/view/CMS/CompOpsPRUnifiedOfficer)
+   * [Operation Support](https://twiki.cern.ch/twiki/bin/view/CMS/CompOpsPROperationSupport)
 
 3. [Unified](https://twiki.cern.ch/twiki/bin/view/CMS/CompOpsUnifiedReference)
 
