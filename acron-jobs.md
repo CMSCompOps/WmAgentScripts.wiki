@@ -54,4 +54,33 @@ This script cleans the logs in the _local_, _cache_ and _html_ directories.
 ### 1. [chechmem.sh](https://github.com/CMSCompOps/WmAgentScripts/blob/master/checkmem.sh)
 This script saves memory used by all machines(0268,0269,0272,0273,0274,0275) and saves in '/data/unified/www/logs/checkmem/' directory.
 
-### 2. 
+### 2. [credentials.sh](https://github.com/CMSCompOps/WmAgentScripts/blob/master/credentials.sh)
+This script makes the variables for the **cookies** like _jira_, _mcm_, and _user proxy_ in the /tmp folder.
+
+### 3. [cWrap.sh Unified/pushor.py](https://github.com/CMSCompOps/WmAgentScripts/blob/master/cWrap.sh)
+This script runs the **pushor** module which checks the difference for Github, pushes if any difference is found and sends an email.
+
+### 4. [whatjob.sh](https://github.com/CMSCompOps/WmAgentScripts/blob/master/whatjob.sh)
+This script checks nodes, cronjobs, and other stats and records on http://cms-unified.web.cern.ch/cms-unified/info.txt
+
+### 5. [cleanlog.sh](https://github.com/CMSCompOps/WmAgentScripts/blob/master/cleanlog.sh)
+This script cleans the logs in the _local_, _cache_ and _html_ directories. 
+
+### 6. [cleanBackfills.sh](https://github.com/CMSCompOps/WmAgentScripts/blob/master/cleanBackfills.sh)
+This script export user proxy, set environment, and runs cleanBackfills.py which clear old requests. 
+
+# Production Machines 
+
+## vocms0268
+
+### 1. [sync.sh](https://github.com/CMSCompOps/WmAgentScripts/blob/master/sync.sh)
+This script is used to _sync_ the Github repository changes to the vo machine.
+
+### 2. [credentials.sh](https://github.com/CMSCompOps/WmAgentScripts/blob/master/credentials.sh)
+This script makes the variables for the **cookies** like _jira_, _mcm_, and _user proxy_ in the /tmp folder.
+
+### 3. [precycle.sh](https://github.com/CMSCompOps/WmAgentScripts/blob/master/precycle.sh)
+This scripts checks and sets a lock and runs **transferor** and **stagor** modules. 
+
+### 4. [postcycle-review-recovering.sh](https://github.com/CMSCompOps/WmAgentScripts/blob/master/postcycle-review-recovering.sh)
+This scripts checks and sets a lock and runs **checkor** with _--review_ parameter
