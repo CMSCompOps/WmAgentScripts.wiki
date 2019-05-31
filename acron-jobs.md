@@ -114,4 +114,27 @@ This script runs the **cachor** module.
 ### 4. [cWrap.sh Unified/stuckor.py](https://github.com/CMSCompOps/WmAgentScripts/blob/master/cWrap.sh)
 This script runs the **stuckor** module.
 
-### 5. [assigncycle.sh]()
+### 5. [assigncycle.sh](https://github.com/CMSCompOps/WmAgentScripts/blob/master/assigncycle.sh)
+This script checks and set a lock and runs **injector**, **batchor**, and **assignor** modules.
+
+### 6. [unlockingcycle.sh](https://github.com/CMSCompOps/WmAgentScripts/blob/master/unlockingcycle.sh)
+This script checks and set a lock and runs **lockor** module.
+
+### 7. [postcycle-review-manual.sh](https://github.com/CMSCompOps/WmAgentScripts/blob/master/postcycle-review-manual.sh)
+This script checks and set a lock and runs **checkor** module with --review parameter.
+
+### 8. [actcycle.sh](https://github.com/CMSCompOps/WmAgentScripts/blob/master/actcycle.sh)
+This script checks and set a lock and runs **actor** module which takes input from the wtc console to run ACDCs and clones.
+
+### 9. [gqcycle.sh](https://github.com/CMSCompOps/WmAgentScripts/blob/master/gqcycle.sh)
+This script checks and set a lock and runs **gq** module.
+
+### 10. [logscycle.sh](https://github.com/CMSCompOps/WmAgentScripts/blob/master/logscycle.sh)
+This script checks and set a lock and runs ** efficiencor** module with a parameter 1.
+
+### 11. [inputscycle.sh](https://github.com/CMSCompOps/WmAgentScripts/blob/master/inputscycle.sh)
+This script sets a voms proxy and runs **inputs_summary.py** to check input data stat at tape .
+
+### 12. [cleanlog.sh](https://github.com/CMSCompOps/WmAgentScripts/blob/master/cleanlog.sh)
+This script cleans the logs in the _local_, _cache_ and _html_ directories. 
+
