@@ -129,6 +129,6 @@ This script checks and set a lock and runs **actor** module which takes input fr
 ### 9. [gqcycle.sh](https://github.com/CMSCompOps/WmAgentScripts/blob/master/gqcycle.sh)
 This script checks and set a lock and runs **gq** module.
 
-### 12. [cleanlog.sh](https://github.com/CMSCompOps/WmAgentScripts/blob/master/cleanlog.sh)
+### 10. [cleanlog.sh](https://github.com/CMSCompOps/WmAgentScripts/blob/master/cleanlog.sh)
 This script cleans the logs in the _local_, _cache_ and _html_ directories. 
 
