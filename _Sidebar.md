@@ -3,3 +3,5 @@ P&R wiki pages
 [Home](https://github.com/CMSCompOps/WmAgentScripts/wiki)
 
 [Acron jobs](https://github.com/CMSCompOps/WmAgentScripts/wiki/acron-jobs)
+
+[Unified Manual Operations](https://github.com/CMSCompOps/WmAgentScripts/wiki/Unified-Manual-Operation-resources)
