@@ -1,3 +1,6 @@
+## list of acronjobs 
+`/afs/cern.ch/user/c/cmsunified/public/acronjobs.txt`
+
 ## vocms0272
 
 ### 1. unified_component_monitor.sh
