@@ -3,7 +3,7 @@
 Running the script
 > Step 1: Be logged in into lxplus as **cmsunified**.
 
-> Step 2: If you want to **stop** all acronjobs running under cmsunified.
+> Step 2: If you want to **stop/remove** all acronjobs running under cmsunified.
 
 `./switch kill`
 
@@ -14,7 +14,7 @@ Running the script
 
 ### Alternatives:
 
-> Step 2: If you want to **stop** all acronjobs running under cmsunified.
+> Step 2: If you want to **stop/remove** all acronjobs running under cmsunified.
 
 `./killswitch`
 
