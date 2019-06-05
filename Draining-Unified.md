@@ -6,7 +6,7 @@ https://github.com/CMSCompOps/WmAgentScripts/blob/master/cWrap.sh#L31
 
 `touch /eos/cms/store/unified/unified_drain`
 
-### **Resume** modules running
+### **Resume** running the modules
 
 `rm /eos/cms/store/unified/unified_drain`
 
