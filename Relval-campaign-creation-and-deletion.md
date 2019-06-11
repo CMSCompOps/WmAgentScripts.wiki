@@ -7,7 +7,7 @@ Relval campaigns are automatically created and deleted by unified.
 Unified/bathcor.py creates the campaigns with default config:
 The fraction pass is always supposed to be 0.
 
-`default_setup = {'
+`default_setup = {`
 `        "go" :True,`
 `        "parameters" : {`
 `            "SiteWhitelist": [ "T1_US_FNAL" ],`
