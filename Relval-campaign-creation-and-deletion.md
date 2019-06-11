@@ -8,30 +8,30 @@ Unified/bathcor.py creates the campaigns with default config:
 
 The fraction pass is always supposed to be 0.
 
-`default_setup = {`
+`default_setup = {
 
-`        "go" :True,`
+        "go" :True,
 
-`        "parameters" : {`
+        "parameters" : {
 
-`            "SiteWhitelist": [ "T1_US_FNAL" ],`
+            "SiteWhitelist": [ "T1_US_FNAL" ],
 
-`            "MergedLFNBase": "/store/relval",`
+            "MergedLFNBase": "/store/relval",
 
-`            "Team" : "relval",`
+            "Team" : "relval",
 
-`            "NonCustodialGroup" : "RelVal"`
+            "NonCustodialGroup" : "RelVal"
 
-`            },`
+            },
 
-`        "custodial_override" : "notape",`
+        "custodial_override" : "notape",
 
-`        "phedex_group" : "RelVal",`
+        "phedex_group" : "RelVal",
 
-`        "lumisize" : -1,`
+        "lumisize" : -1,
 
-`        "fractionpass" : 0.0,`
+        "fractionpass" : 0.0,
 
-`        "maxcopies" : 1`
+        "maxcopies" : 1
 
-`        }`
+        }`
