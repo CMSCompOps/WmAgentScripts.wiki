@@ -9,3 +9,5 @@ P&R wiki pages
 [Unified Draining](https://github.com/CMSCompOps/WmAgentScripts/wiki/Draining-Unified)
 
 [Relval Campaigns](https://github.com/CMSCompOps/WmAgentScripts/wiki/Relval-campaign-accessing,-creation-and-deletion)
+
+[New ReqMgr Status' update in Unified](https://github.com/CMSCompOps/WmAgentScripts/wiki/Modules-need-to-update-reqmgr-status)
