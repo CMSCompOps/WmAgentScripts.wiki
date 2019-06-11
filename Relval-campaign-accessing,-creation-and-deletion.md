@@ -4,7 +4,7 @@ Relval campaigns are automatically created and deleted by unified.
 
 **Relval campaign creation**:
 
-[Unified/bathcor.py](https://github.com/CMSCompOps/WmAgentScripts/blob/master/Unified/batchor.py#L35) creates the campaigns with default config:
+[Unified/batchor.py](https://github.com/CMSCompOps/WmAgentScripts/blob/master/Unified/batchor.py#L35) creates the campaigns with default config:
 
 The fraction pass is always supposed to be 0.
 
