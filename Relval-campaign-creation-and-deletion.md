@@ -4,11 +4,12 @@ Relval campaigns are automatically created and deleted by unified.
 
 **Relval campaign creation**:
 
-Unified/bathcor.py creates the campaigns with default config:
+[Unified/bathcor.py](https://github.com/CMSCompOps/WmAgentScripts/blob/master/Unified/batchor.py#L35) creates the campaigns with default config:
 
 The fraction pass is always supposed to be 0.
 
 `
+
 default_setup = {
 
         "go" :True,
@@ -35,8 +36,11 @@ default_setup = {
 
         "maxcopies" : 1
 
-        }`
+        }
+
+`
 
 **Relval campaign deletion**
 
-(code deleting the campaign)[https://github.com/CMSCompOps/WmAgentScripts/blob/master/Unified/batchor.py#L123]
+[code deleting the campaign](https://github.com/CMSCompOps/WmAgentScripts/blob/master/Unified/batchor.py#L123)
+[closing campaign in closor](https://github.com/CMSCompOps/WmAgentScripts/blob/001865c975d64c07b214cd0d8d85c2258d3510d2/Unified/closor.py#L378)
