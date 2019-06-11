@@ -8,9 +8,8 @@ Relval campaigns are automatically created and deleted by unified.
 
 The fraction pass is always supposed to be 0.
 
-``
-
-default_setup = {
+`
+ default_setup = {
 
         "go" :True,
 
@@ -37,11 +36,17 @@ default_setup = {
         "maxcopies" : 1
 
         }
-
-``
+`
 
 **Relval campaign deletion**
 
 [code deleting the campaign](https://github.com/CMSCompOps/WmAgentScripts/blob/master/Unified/batchor.py#L123)
 
 [closing campaign in closor](https://github.com/CMSCompOps/WmAgentScripts/blob/001865c975d64c07b214cd0d8d85c2258d3510d2/Unified/closor.py#L378)
+
+**Checking relval campaigns**
+
+* ReqMgr2 JSON's gives the name of the campaign for the relval workflow
+* It doesn't exists in campaigns.json
+* Run 
+`python campaignsConfiguration.py --name {campaign name}`
