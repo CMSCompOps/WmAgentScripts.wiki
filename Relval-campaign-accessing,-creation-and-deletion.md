@@ -47,6 +47,7 @@ The fraction pass is always supposed to be 0.
 **Checking relval campaigns**
 
 * ReqMgr2 JSON's gives the name of the campaign for the relval workflow
-* It doesn't exists in campaigns.json
+* It doesn't exist in campaigns.json
 * Run 
 `python campaignsConfiguration.py --name {campaign name}`
+* This gives you the configuration of the campaign
