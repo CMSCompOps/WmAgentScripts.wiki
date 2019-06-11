@@ -48,6 +48,7 @@ The fraction pass is always supposed to be 0.
 
 * ReqMgr2 JSON's gives the name of the campaign for the relval workflow
 * It doesn't exist in campaigns.json
-* Run 
+* Go to vocms0275, setup basic proxy, and export, source python environment as per the [repo readme](https://github.com/CMSCompOps/WmAgentScripts/blob/master/README.rst)
+* In the WmAgentScripts repo, Run 
 `python campaignsConfiguration.py --name {campaign name}`
 * This gives you the configuration of the campaign
