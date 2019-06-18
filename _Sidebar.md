@@ -11,3 +11,5 @@ P&R wiki pages
 [Relval Campaigns](https://github.com/CMSCompOps/WmAgentScripts/wiki/Relval-campaign-accessing,-creation-and-deletion)
 
 [New ReqMgr Status' update in Unified](https://github.com/CMSCompOps/WmAgentScripts/wiki/Modules-need-to-update-reqmgr-status)
+
+[Reset WTC Console](https://github.com/CMSCompOps/WmAgentScripts/wiki/Reset-WTC-Console:-vocms0113)
