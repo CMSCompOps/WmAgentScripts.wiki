@@ -1,6 +1,9 @@
 ## MC and Data files:
 
-These files are available at DAS and can be easily checked there by typing file=<file name> in the search box.
+These files are available at DAS and can be easily checked there by typing file=<file name> in the search box. You don't need to find the file through the commands over the terminal.
+
+You can find the everyday updated MC/Data _lost/globally invalidated files_ here:
+> https://docs.google.com/spreadsheets/d/11fFsDOTLTtRcI4Q3gXw0GNj4ZS8IoXMoQDC3CbOo_2o/edit?ts=5d08a74f#gid=1288927704
 
 ## Unmerged files:
 
