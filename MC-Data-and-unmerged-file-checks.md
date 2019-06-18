@@ -18,3 +18,6 @@ to get pfn use this link:
 
 Example to check pfn:
 > https://cmsweb.cern.ch/phedex/datasvc/perl/prod/lfn2pfn?node=T1_ES_PIC_Disk&protocol=srmv2&lfn=/store/abc
+
+You can find the everyday updated unmerged _lost files_ here:
+> https://docs.google.com/spreadsheets/d/1CLgB__HMqlMLkL_IwcHwNELWle0-NxFMkx0_7kQCUL8/edit?usp=sharing
