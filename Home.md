@@ -6,7 +6,7 @@ Structured documentation will be added in series of wiki.
 
 2. Responsibilities
    * [L3](https://twiki.cern.ch/twiki/bin/view/CMS/CompOpsPRL3Responsibilities)
-   * [Workflow Manager](https://twiki.cern.ch/twiki/bin/view/CMS/CompOpsPRWorkflowTrafficController)
+   * [Workflow Manager](https://twiki.cern.ch/twiki/bin/view/CMS/CompOpsPRWorkflowManger)
    * [Agent Doc](https://twiki.cern.ch/twiki/bin/view/CMS/CompOpsPRAgentDoc)
    * [Unified Officer](https://twiki.cern.ch/twiki/bin/view/CMS/CompOpsPRUnifiedOfficer)
    * [Operation Support](https://twiki.cern.ch/twiki/bin/view/CMS/CompOpsPROperationSupport)
