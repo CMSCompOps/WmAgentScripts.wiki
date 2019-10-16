@@ -18,4 +18,4 @@ P&R wiki pages
 
 [Oracle DB](https://github.com/CMSCompOps/WmAgentScripts/wiki/Oracle-db-for-unified)
 
-[MongoDB GIU](https://github.com/CMSCompOps/WmAgentScripts/wiki/MongoDB-GUI)
+[MongoDB GUI](https://github.com/CMSCompOps/WmAgentScripts/wiki/MongoDB-GUI)
