@@ -9,3 +9,5 @@ ssh -f -N username@vocms0274.cern.ch -L 8090:localhost:27017
 ```
 
 I used https://www.tecmint.com/create-ssh-tunneling-port-forwarding-in-linux/ for reference. 
+
+Run Mongodb compass community and change the port to 8090. It should be able to connect to the mongodb on vocms0274 and show the GUI.
