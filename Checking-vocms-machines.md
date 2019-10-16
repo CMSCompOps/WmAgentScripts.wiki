@@ -6,7 +6,7 @@ alternatively to check the shell script running, go to /data/unified/WmAgentScri
 
 kill the processes running for more than 1 hour and check the lock file again. If it exists, remove the .lock file using rm command. 
 
-### some important links for machines:
+### some important links to check machines and puppet reports:
 > http://judy.cern.ch
 
 > http://openstack.cern.ch
