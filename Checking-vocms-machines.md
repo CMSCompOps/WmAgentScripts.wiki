@@ -8,6 +8,7 @@ kill the processes running for more than 1 hour and check the lock file again. I
 
 ### some important links for machines:
 > http://judy.cern.ch
+
 > http://openstack.cern.ch
 
 run puppet agent in the machine:
