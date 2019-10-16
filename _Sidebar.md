@@ -19,3 +19,5 @@ P&R wiki pages
 [Oracle DB](https://github.com/CMSCompOps/WmAgentScripts/wiki/Oracle-db-for-unified)
 
 [MongoDB GUI](https://github.com/CMSCompOps/WmAgentScripts/wiki/MongoDB-GUI)
+
+[Check unified machines](https://github.com/CMSCompOps/WmAgentScripts/wiki/Checking-vocms-machines)
