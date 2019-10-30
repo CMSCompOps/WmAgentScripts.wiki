@@ -5,3 +5,5 @@
 * [Unified/batchor](https://github.com/CMSCompOps/WmAgentScripts/commit/215bcfd62cf73b0d767075c7dd696fc1f2aaf6b4)
 
 * [Unified/closor](https://github.com/CMSCompOps/WmAgentScripts/commit/aab1dabc8a3e5cc10326690be5e2031b3da4e2a8)
+
+*[Unified/checkor](https://github.com/CMSCompOps/WmAgentScripts/commit/433e80c0417591be2230abfa002f428a817c26de)
