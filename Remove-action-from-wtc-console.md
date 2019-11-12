@@ -1,3 +1,14 @@
+## From the script
+
+Use the script [report_action.py](https://github.com/CMSCompOps/WmAgentScripts/blob/master/report_action.py) to remove the action from the console. 
+
+eg.
+
+```
+./report_action.py pdmvserv_task_EXO-RunIIFall15DR76-02881__v1_T_161023_203729_6124
+```
+
+
 ## From MongoDB
 
 ```
