@@ -6,6 +6,8 @@ P&R wiki pages
 
 [Unified Manual Operations](https://github.com/CMSCompOps/WmAgentScripts/wiki/Unified-Manual-Operation-resources)
 
+[remove actions from wtc console](https://github.com/CMSCompOps/WmAgentScripts/wiki/Remove-action-from-wtc-console)
+
 [Unified Draining](https://github.com/CMSCompOps/WmAgentScripts/wiki/Draining-Unified)
 
 [Relval Campaigns](https://github.com/CMSCompOps/WmAgentScripts/wiki/Relval-campaign-accessing,-creation-and-deletion)
