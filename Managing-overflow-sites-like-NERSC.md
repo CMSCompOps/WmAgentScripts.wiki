@@ -13,3 +13,5 @@
 
 Module used in unified for managing overflow sites - [equalizor.py](https://github.com/CMSCompOps/WmAgentScripts/blob/master/Unified/equalizor.py)
 
+### side note from Alan
+> Unified adds NERSC to the DESIRED_Sites job classad! If we manage to add NERSC to the SiteWhitelist, then we would be able to use more NERSC resources (and get more work on the FNAL agents)
