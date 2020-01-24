@@ -5,9 +5,16 @@
 * Campaign is setup with overflow OR the workflow requires no primary input (like wmLHEGS)
 
 ```
-    "overflow": {}
+    "overflow": {
+     ...
+}
 ```
 
+> overflow empty means no overflow
+
+> for workflow will no input like GS or wmLHEGS it will automatically enable overflow to HPC
+
+> for workflow with input (like SIM etc) it will only overflow if we enable overflow PRIM
 
 Module used in unified for managing overflow sites - [equalizor.py](https://github.com/CMSCompOps/WmAgentScripts/blob/master/Unified/equalizor.py)
 
