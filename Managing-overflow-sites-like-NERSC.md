@@ -5,8 +5,7 @@
 * Campaign is setup with overflow OR the workflow requires no primary input (like wmLHEGS)
 
 ```
-    "overflow": {}, 
-
+    "overflow": {}
 ```
 
 
