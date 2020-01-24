@@ -14,7 +14,7 @@
 
 > for workflow will no input like GS or wmLHEGS it will automatically enable overflow to HPC
 
-> for workflow with input (like SIM etc) it will only overflow if we enable overflow PRIM
+> for workflow with input (like SIM etc) it will only overflow if we enable overflow PRIM.
 sometimes we need it, like UL campaigns where the GEN input is really light so reading over xrootd has no problem
 
 
