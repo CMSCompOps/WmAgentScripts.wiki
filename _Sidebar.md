@@ -29,3 +29,5 @@ P&R wiki pages
 [DMWM important links](https://github.com/CMSCompOps/WmAgentScripts/wiki/Important-links-from-dmwm)
 
 [managing overflow sites](https://github.com/CMSCompOps/WmAgentScripts/wiki/Managing-overflow-sites-like-NERSC)
+
+[GitHub Actions](https://github.com/CMSCompOps/WmAgentScripts/wiki/GitHub-Actions-on-this-repo)
