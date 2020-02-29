@@ -6,3 +6,5 @@
 ```
 /revert <commit_sha>
 ```
+
+3. check_synatx: Uses [pycodestyle](https://github.com/marketplace/actions/pycodestyle) to check errors in Python code. 
