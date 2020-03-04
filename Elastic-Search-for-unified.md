@@ -46,4 +46,4 @@ Mapping:
     }
 ```
 
-To get access, join the egroup: cms-comp-ops-workflow-team-admin
+To get access, join the egroup: _cms-comp-ops-workflow-team-admin_
