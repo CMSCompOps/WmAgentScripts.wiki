@@ -24,6 +24,8 @@ P&R wiki pages
 
 [MongoDB GUI](https://github.com/CMSCompOps/WmAgentScripts/wiki/MongoDB-GUI)
 
+[MongoDB CLI commands](https://github.com/CMSCompOps/WmAgentScripts/wiki/Mongo-CLI)
+
 [Check unified machines](https://github.com/CMSCompOps/WmAgentScripts/wiki/Checking-vocms-machines)
 
 [DMWM important links](https://github.com/CMSCompOps/WmAgentScripts/wiki/Important-links-from-dmwm)
