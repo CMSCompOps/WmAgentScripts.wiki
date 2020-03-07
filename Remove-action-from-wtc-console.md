@@ -1,6 +1,6 @@
 ## From the script
 
-Use the script [report_action.py](https://github.com/CMSCompOps/WmAgentScripts/blob/master/report_action.py) to remove the action from the console. 
+Use the script report_action.py to remove the action from the console. This script can be taken from the operator or from the Tools and Integration team.
 
 eg.
 
