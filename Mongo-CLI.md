@@ -9,3 +9,6 @@ See collections inside a database:
 
 Count values inside the collection:
 > db.```collectionname```.count()
+
+See data inside the collection:
+> db.```collectionname```.find()
