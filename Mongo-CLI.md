@@ -12,3 +12,6 @@ Count values inside the collection:
 
 See data inside the collection:
 > db.```collectionname```.find()
+
+To see proper JSON formatted data:
+> db.```collectionname```.findOne()
