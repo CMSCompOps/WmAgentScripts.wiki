@@ -6,3 +6,6 @@ Create/use a database:
 
 See collections inside a database:
 > show collections
+
+Count values inside the collection:
+> db.<collectionname>.count()
