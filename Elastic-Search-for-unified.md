@@ -4,6 +4,12 @@ New Instance:
 Old Instance:
 > es-unified.cern.ch
 
+The main web app of unified uses this to display all logs:
+> https://cms-unified.web.cern.ch/cms-unified/showlog/
+
+It is hosted in:
+> /eos/cms/store/unified/www/showlog/index.php
+
 Index list:
 ```
 "number_of_shards": "8",
