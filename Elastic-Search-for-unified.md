@@ -15,7 +15,7 @@ Index list:
 "number_of_shards": "8",
       "provided_name": "unified-logs",
       "creation_date": "1583312740438",
-      "number_of_replicas": "1",
+      "number_of_replicas": "2",
       "uuid": "K7EWlW7IQuSRgTEZ4XGbTg",
       "version": {
         "created": "7010199"
