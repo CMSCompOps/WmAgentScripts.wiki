@@ -50,7 +50,8 @@ This script cleans the logs in the _local_, _cache_ and _html_ directories.
 
 ## vocms0274
 
-### No acronjobs except clearing logs.
+### No acronjobs.
+### Has MongoDB instance running on it. 
 
 ## vocms0275
 
