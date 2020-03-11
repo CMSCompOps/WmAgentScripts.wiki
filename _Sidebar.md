@@ -26,6 +26,8 @@ P&R wiki pages
 
 [MongoDB CLI commands](https://github.com/CMSCompOps/WmAgentScripts/wiki/Mongo-CLI)
 
+[Unified machine openstack projects and hostgroups](https://github.com/CMSCompOps/WmAgentScripts/wiki/Unified-vocms-machines-openstack-projects)
+
 [Check unified machines](https://github.com/CMSCompOps/WmAgentScripts/wiki/Checking-vocms-machines)
 
 [DMWM important links](https://github.com/CMSCompOps/WmAgentScripts/wiki/Important-links-from-dmwm)
