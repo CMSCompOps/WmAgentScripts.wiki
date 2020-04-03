@@ -8,5 +8,5 @@ Path to mongoDB backup as of 3/04/2020.
 ```
 
 Check the maximum space taken by folders in a directory
-> du -hsx /eos/cms/store/unified/bk_mongobd/*| sort -rh | head -10
+> du -hsx /data/*| sort -rh | head -10
 
