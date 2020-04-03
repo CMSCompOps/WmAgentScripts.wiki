@@ -1,7 +1,8 @@
+Path to mongoDB backup as of 3/04/2020.
+> /eos/cms/store/unified/bk_mongobd/
+
 ```
-[root@vocms0274 ~]# du -hsx /eos/cms/store/unified/bk_mongobd/*| sort -rh | head -10
 866G	/eos/cms/store/unified/bk_mongobd/db
 73G	/eos/cms/store/unified/bk_mongobd/mongodb
 20G	/eos/cms/store/unified/bk_mongobd/logs
-[root@vocms0274 ~]# 
 ```
