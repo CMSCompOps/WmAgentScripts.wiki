@@ -6,3 +6,7 @@ Path to mongoDB backup as of 3/04/2020.
 73G	/eos/cms/store/unified/bk_mongobd/mongodb
 20G	/eos/cms/store/unified/bk_mongobd/logs
 ```
+
+Check the maximum space taken by folders in a directory
+> du -hsx /eos/cms/store/unified/bk_mongobd/*| sort -rh | head -10
+
