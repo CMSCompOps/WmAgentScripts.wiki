@@ -24,6 +24,8 @@ P&R wiki pages
 
 [MongoDB GUI](https://github.com/CMSCompOps/WmAgentScripts/wiki/MongoDB-GUI)
 
+[MongoDB Backup](https://github.com/CMSCompOps/WmAgentScripts/wiki/MongoDB-backup)
+
 [MongoDB CLI commands](https://github.com/CMSCompOps/WmAgentScripts/wiki/Mongo-CLI)
 
 [GWMSMON Dependency](https://github.com/CMSCompOps/WmAgentScripts/wiki/gwmsmon-dependency)
