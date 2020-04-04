@@ -20,6 +20,8 @@ P&R wiki pages
 
 [Check unmerged file](https://github.com/CMSCompOps/WmAgentScripts/wiki/MC-Data-and-unmerged-file-checks)
 
+[MongoDB routine cleanup](https://github.com/CMSCompOps/WmAgentScripts/wiki/MongoDB-routine-cleanup)
+
 [Oracle DB](https://github.com/CMSCompOps/WmAgentScripts/wiki/Oracle-db-for-unified)
 
 [MongoDB GUI](https://github.com/CMSCompOps/WmAgentScripts/wiki/MongoDB-GUI)
