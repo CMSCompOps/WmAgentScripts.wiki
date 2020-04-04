@@ -23,17 +23,11 @@ Important notes on compacting:
 
 **Script:**
 1. `ssh vocms0274.cern.ch`
-
 2. `mongo` (get into mongo shell)
-
 3. `show dbs`
-
 4. `use unified`
-
 5. `show collections`
-
 6. `compact command` **(needs rework)**
-
 7. `exit`
 
 ## Compacting the whole database
