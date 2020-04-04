@@ -9,7 +9,7 @@ More details of the MongoDB storage structure can be found: [MongoBD storage str
 Due to the structure above, the size of the data files will never decrease. Sometimes it could use up all the space in the partition. Therefore, a cleaning routine is required for MongoDB maintenance.
 
 **Procedure:**
-* Check the pace usage of /data partition once a month
+* Check the space usage of /data partition once a month (`/data` partition on the machine 0274)
 * Clean the disk space when the usage exceeds 400 GB (40% of the disk).
 
 # Free Disk Space
