@@ -23,11 +23,17 @@ Important notes on compacting:
 
 **Script:**
 1. `ssh vocms0274.cern.ch`
+
 2.`mongo` (get into mongo shell)
+
 3.`show dbs`
+
 4.`use unified`
+
 5.`show collections`
+
 6.`compact command` **(needs rework)**
+
 7.`exit`
 
 ## Compacting the whole database
@@ -38,17 +44,17 @@ Important notes on running a repair:
 
 **Script:**
 * When there is enough free disk space in /data partition
-1. make backup in /eos/cms/store/unified/bk_mongod/  (copy db to this directory)
-2. service mongod stop
-3. rm -r /data/mongod/db/journal     (disbale journal for repair)
-4. mongod --repair --dbpath /data/mongod/db
-5. service mongod start
+1. make backup in `/eos/cms/store/unified/bk_mongod/`  (copy db to this directory)
+2. `service mongod stop`
+3. `rm -r /data/mongod/db/journal`     (disbale journal for repair)
+4.` mongod --repair --dbpath /data/mongod/db`
+5. `service mongod start`
 
 * When there no enough free disk space in /data partition
 1. make 2 backups in `/eos/cms/store/unified/bk_mongod/` (one for backup, one for datafile reduction). For example: `/eos/cms/store/unified/bk_mongod/db/` and `/eos/cms/store/unified/bk_mongod/db_b`k .
 2. `service mongod stop`
 3. `cd /eos/cms/store/unified/bk_mongod/db_bk`
-4. `rm -rf journal`
+4. `rm -rf journal` (disbale journal for repair)
 5. `mongod --repair --dbpath /eos/cms/store/unified/bk_mongod/db_bk`  (After a while, the data files will shrink)
 6. `cd /data/mongod/db/`
 7. `rm -r /data/mongod/db/`
