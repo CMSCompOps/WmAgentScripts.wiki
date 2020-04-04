@@ -9,8 +9,8 @@ More details of the MongoDB storage structure can be found: [MongoBD storage str
 Due to the structure above, the size of the data files will never decrease. Sometimes it could use up all the space in the partition. Therefore, a cleaning routine is required for MongoDB maintenance.
 
 **Procedure:**
-Check the pace usage of /data partition once a month
-Clean the disk space when the usage exceeds 400 GB (40% of the disk).
+* Check the pace usage of /data partition once a month
+* Clean the disk space when the usage exceeds 400 GB (40% of the disk).
 
 # Free Disk Space
 There are two ways to free the disk space: compact and repair.
@@ -22,12 +22,13 @@ Important notes on compacting:
 * Compacting individual collections will **not reduce your storage footprint on disk** (i.e., your fileSize) but it will defragment the collections you compact.
 
 Script:
-ssh vocms0274.cern.ch
-mongo (get into mongo shell)
-show dbs
-use unified
-show collections
-compact command **(needs rework)**
+`ssh vocms0274.cern.ch`
+`mongo (get into mongo shell)`
+`show dbs`
+`use unified`
+`show collections`
+`compact command **(needs rework)**`
+`exit`
 
 ## Compacting the whole database
 To compact all the databases on your server process, stop the mongod process and run it with the "--repair" option.
