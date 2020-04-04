@@ -22,13 +22,13 @@ Important notes on compacting:
 * Compacting individual collections will **not reduce your storage footprint on disk** (i.e., your fileSize) but it will defragment the collections you compact.
 
 **Script:**
-* `ssh vocms0274.cern.ch`
-* `mongo (get into mongo shell)`
-* `show dbs`
-* `use unified`
-* `show collections`
-* `compact command **(needs rework)**`
-* `exit`
+1. `ssh vocms0274.cern.ch`
+2.`mongo` (get into mongo shell)
+3.`show dbs`
+4.`use unified`
+5.`show collections`
+6.`compact command` **(needs rework)**
+7.`exit`
 
 ## Compacting the whole database
 To compact all the databases on your server process, stop the mongod process and run it with the "--repair" option.
@@ -45,13 +45,13 @@ Important notes on running a repair:
 5. service mongod start
 
 * When there no enough free disk space in /data partition
-1. make 2 backups in /eos/cms/store/unified/bk_mongod/ (one for backup, one for datafile reduction). For example: /eos/cms/store/unified/bk_mongod/db/ and /eos/cms/store/unified/bk_mongod/db_bk .
-2. service mongod stop
-3. cd /eos/cms/store/unified/bk_mongod/db_bk
-4. rm -rf journal
-5. mongod --repair --dbpath /eos/cms/store/unified/bk_mongod/db_bk  (After a while, the data files will shrink)
-6. cd /data/mongod/db/
-7. rm -r /data/mongod/db/
-8. cp -r /eos/cms/store/unified/bk_mongod/db_bk/* .
-9. chown -R mongodb:mongodb *    (change the ownership of all the files to mongodb, or else we can't start mongod)
-10. service mongod start
+1. make 2 backups in `/eos/cms/store/unified/bk_mongod/` (one for backup, one for datafile reduction). For example: `/eos/cms/store/unified/bk_mongod/db/` and `/eos/cms/store/unified/bk_mongod/db_b`k .
+2. `service mongod stop`
+3. `cd /eos/cms/store/unified/bk_mongod/db_bk`
+4. `rm -rf journal`
+5. `mongod --repair --dbpath /eos/cms/store/unified/bk_mongod/db_bk`  (After a while, the data files will shrink)
+6. `cd /data/mongod/db/`
+7. `rm -r /data/mongod/db/`
+8. `cp -r /eos/cms/store/unified/bk_mongod/db_bk/* .`
+9. `chown -R mongodb:mongodb *`    (change the ownership of all the files to mongodb, or else we can't start mongod)
+10. `service mongod start`
