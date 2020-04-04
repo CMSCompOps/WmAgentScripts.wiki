@@ -21,14 +21,14 @@ Important notes on compacting:
 * This operation blocks all other database activity when running and will cause downtime.
 * Compacting individual collections will **not reduce your storage footprint on disk** (i.e., your fileSize) but it will defragment the collections you compact.
 
-Script:
-`ssh vocms0274.cern.ch`
-`mongo (get into mongo shell)`
-`show dbs`
-`use unified`
-`show collections`
-`compact command **(needs rework)**`
-`exit`
+**Script:**
+* `ssh vocms0274.cern.ch`
+* `mongo (get into mongo shell)`
+* `show dbs`
+* `use unified`
+* `show collections`
+* `compact command **(needs rework)**`
+* `exit`
 
 ## Compacting the whole database
 To compact all the databases on your server process, stop the mongod process and run it with the "--repair" option.
@@ -36,7 +36,7 @@ Important notes on running a repair:
 * This operation blocks all other database activity when running and will cause downtime.
 * Running a repair requires **free disk space** equal to the size of your current data set plus 2 GB. If there no enough space in "data" partition (disk space 1TB), then we need to make copy in the /data/mongod/db directory into /eos/cms/store/unified/bk_mongod/ and run repair by setting it as dbpath.
 
-Procedure:
+**Script:**
 * When there is enough free disk space in /data partition
 1. make backup in /eos/cms/store/unified/bk_mongod/  (copy db to this directory)
 2. service mongod stop
