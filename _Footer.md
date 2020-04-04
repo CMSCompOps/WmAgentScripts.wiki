@@ -4,7 +4,8 @@ There are three layers of mongoBD storage structure: dataSize, storageSize, and 
 2. The storageSize metric is equal to the size (in bytes) of all the data extents in the database. This number is larger than dataSize because it includes yet-unused space (in data extents) and space vacated by deleted or moved documents within extents.
 3. The fileSize metric is equal to the size (in bytes) of all the data extents, index extents and yet-unused space (in data files) in the database. This metric represents the storage footprint of your database on disk. **This is the size of all the data files**.
 
-More details of the MongoDB storage structure can be found: [MongoBD storage structure](https://blog.mlab.com/2014/01/how-big-is-your-mongodb/)
+More details of the MongoDB storage structure can be found: [MongoBD storage structure](https://blog.mlab.com/2014/01/how-big-is-your-mongodb/).
+
 Due to the structure above, the size of the data files will never decrease. Sometimes it could use up all the space in the partition. Therefore, a cleaning routine is required for MongoDB maintenance.
 
 **Procedure:**
