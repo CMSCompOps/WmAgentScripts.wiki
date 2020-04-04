@@ -22,20 +22,19 @@ Important notes on compacting:
 * Compacting individual collections will **not reduce your storage footprint on disk** (i.e., your fileSize) but it will defragment the collections you compact.
 
 **Script:**
-
 1. `ssh vocms0274.cern.ch`
 
-2.`mongo` (get into mongo shell)
+2. `mongo` (get into mongo shell)
 
-3.`show dbs`
+3. `show dbs`
 
-4.`use unified`
+4. `use unified`
 
-5.`show collections`
+5. `show collections`
 
-6.`compact command` **(needs rework)**
+6. `compact command` **(needs rework)**
 
-7.`exit`
+7. `exit`
 
 ## Compacting the whole database
 To compact all the databases on your server process, stop the mongod process and run it with the "--repair" option.
