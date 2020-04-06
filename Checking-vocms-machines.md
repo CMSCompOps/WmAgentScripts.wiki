@@ -10,7 +10,7 @@ ll | grep .lock
 
 Match the file name with the [acron jobs list](https://github.com/CMSCompOps/WmAgentScripts/wiki/acron-jobs). 
 
-kill the processes running for more than 1 hour and check the lock file again. If it exists, remove the .lock file using rm command. 
+kill the processes running for more than a few hours and check the lock file again. If it exists, remove the .lock file using rm command. 
 
 ### some important links to check machines and puppet reports:
 > http://judy.cern.ch
