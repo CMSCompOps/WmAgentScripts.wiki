@@ -1,6 +1,6 @@
 ### Setting up a testing branch
 
-Every PR needs to go through the (testing branch)[https://github.com/CMSCompOps/WmAgentScripts/tree/testing].
+Every PR needs to go through the [testing branch](https://github.com/CMSCompOps/WmAgentScripts/tree/testing).
 
 ### All links changed from production to testbed
 * cmsweb -> cmsweb-testbed
