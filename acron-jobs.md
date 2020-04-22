@@ -84,7 +84,7 @@ This script is used to _sync_ the Github repository changes to the vo machine.
 This script makes the variables for the **cookies** like _jira_, _mcm_, and _user proxy_ in the /tmp folder.
 
 ### 3. [precycle.sh](https://github.com/CMSCompOps/WmAgentScripts/blob/master/precycle.sh)
-This script checks and sets a lock and runs **transferor** and **stagor** modules. 
+This script checks and sets a lock and runs **transferor** module. 
 
 ### 4. [postcycle-review-recovering.sh](https://github.com/CMSCompOps/WmAgentScripts/blob/master/postcycle-review-recovering.sh)
 This script checks and sets a lock and runs **checkor** module with _--review_ parameter. [Look at the workflows that have already completed and had required actions](https://github.com/CMSCompOps/WmAgentScripts/blob/master/Unified/checkor.py#L98)
