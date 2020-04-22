@@ -8,6 +8,8 @@ P&R wiki pages
 
 [remove actions from wtc console](https://github.com/CMSCompOps/WmAgentScripts/wiki/Remove-action-from-wtc-console)
 
+[Unified Testing machine](https://github.com/CMSCompOps/WmAgentScripts/wiki/CMS-Unified-Testing-machine)
+
 [Unified Draining](https://github.com/CMSCompOps/WmAgentScripts/wiki/Draining-Unified)
 
 [Relval Campaigns](https://github.com/CMSCompOps/WmAgentScripts/wiki/Relval-campaign-accessing,-creation-and-deletion)
