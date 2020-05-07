@@ -87,7 +87,7 @@ This script makes the variables for the **cookies** like _jira_, _mcm_, and _use
 This script checks and sets a lock and runs **checkor** module with _--review_ parameter. [Look at the workflows that have already completed and had required actions](https://github.com/CMSCompOps/WmAgentScripts/blob/master/Unified/checkor.py#L98)
 
 ### 4. [shortcycle.sh](https://github.com/CMSCompOps/WmAgentScripts/blob/master/shortcycle.sh)
-This script checks and sets a lock and runs **mappor** **equalizor** and **addHoc** modules.
+This script checks and sets a lock and runs **mappor** , **equalizor** and **addHoc** modules.
 
 ### 5. [subscribecycle.sh](https://github.com/CMSCompOps/WmAgentScripts/blob/master/subscribecycle.sh)
 This script checks and sets a lock and runs **subscribor** module.
