@@ -18,7 +18,7 @@
 sometimes we need it, like UL campaigns where the GEN input is really light so reading over xrootd has no problem
 
 
-Module used in unified for managing overflow sites - [equalizor.py](https://github.com/CMSCompOps/WmAgentScripts/blob/master/Unified/equalizor.py#L562-L572)
+Module used in unified for managing overflow sites - [mappor.py](https://github.com/CMSCompOps/WmAgentScripts/blob/master/Unified/mappor.py)
 
 ### side note from Alan
 > Unified adds NERSC to the DESIRED_Sites job classad! If we manage to add NERSC to the SiteWhitelist, then we would be able to use more NERSC resources (and get more work on the FNAL agents)
