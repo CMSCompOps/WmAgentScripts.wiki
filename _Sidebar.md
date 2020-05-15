@@ -14,6 +14,8 @@ P&R wiki pages
 
 [Relval Campaigns](https://github.com/CMSCompOps/WmAgentScripts/wiki/Relval-campaign-accessing,-creation-and-deletion)
 
+[Summer Student Projects](https://github.com/CMSCompOps/WmAgentScripts/wiki/Summer-Student-Project)
+
 [Collectd issues on vocms machine](https://github.com/CMSCompOps/WmAgentScripts/wiki/Collectd-related-issues-on-vocms-machines)
 
 [New ReqMgr Status' update in Unified](https://github.com/CMSCompOps/WmAgentScripts/wiki/Modules-need-to-update-reqmgr-status)
