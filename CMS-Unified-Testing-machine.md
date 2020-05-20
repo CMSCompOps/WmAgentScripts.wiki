@@ -3,6 +3,9 @@
 Every PR needs to go through the [testing branch](https://github.com/CMSCompOps/WmAgentScripts/tree/testing).
 
 ### All links changed from production to testbed
+
+[Google Docs Discussion Doc](https://docs.google.com/document/d/1xdm7G4Wf0cR3uc9LizvFb4xDxknOMa06opr_v8QAxLM/edit)
+
 * cmsweb -> cmsweb-testbed
 * elastic-search end point -> es-unified-test7.cern.ch
 
