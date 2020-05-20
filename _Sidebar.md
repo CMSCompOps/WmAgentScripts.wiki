@@ -16,6 +16,8 @@ P&R wiki pages
 
 [Relval Campaigns](https://github.com/CMSCompOps/WmAgentScripts/wiki/Relval-campaign-accessing,-creation-and-deletion)
 
+[PnR MonIT-Graphana dashboards](https://github.com/CMSCompOps/WmAgentScripts/wiki/MonIT-Graphana-Dashboards)
+
 [Summer Student Projects](https://github.com/CMSCompOps/WmAgentScripts/wiki/Summer-Student-Project)
 
 [Collectd issues on vocms machine](https://github.com/CMSCompOps/WmAgentScripts/wiki/Collectd-related-issues-on-vocms-machines)
