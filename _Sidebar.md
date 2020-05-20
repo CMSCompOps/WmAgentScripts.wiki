@@ -8,6 +8,8 @@ P&R wiki pages
 
 [remove actions from wtc console](https://github.com/CMSCompOps/WmAgentScripts/wiki/Remove-action-from-wtc-console)
 
+[Rucio Client](https://github.com/CMSCompOps/WmAgentScripts/wiki/Rucio-Client-in-Unified)
+
 [Unified Testing machine](https://github.com/CMSCompOps/WmAgentScripts/wiki/CMS-Unified-Testing-machine)
 
 [Unified Draining](https://github.com/CMSCompOps/WmAgentScripts/wiki/Draining-Unified)
