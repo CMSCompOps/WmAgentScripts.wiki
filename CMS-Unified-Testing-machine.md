@@ -4,6 +4,7 @@ Every PR needs to go through the [testing branch](https://github.com/CMSCompOps/
 
 ### All links changed from production to testbed
 * cmsweb -> cmsweb-testbed
+* elastic-search end point -> es-unified-test7.cern.ch
 
 ### Separate MongoDB database is also needed for testing
 
