@@ -4,10 +4,10 @@ https://monit-grafana.cern.ch/d/c2zzcTBmz/unified?orgId=11
 
 > Data in this dashboard is fed by a script running as an acron job in vocms0273
 
-### New Dashboards development:
+## New Dashboards development:
 > https://its.cern.ch/jira/browse/CMSMONIT-198
 
-1. MongoDB:
+### MongoDB:
 > Main Dashboard running from mongodb exporter:
 
 https://monit-grafana.cern.ch/d/dBst9dzWk/mongodb?orgId=11&refresh=10s&var-env=vocms0274:9050&var-interval=$__auto_interval_interval
