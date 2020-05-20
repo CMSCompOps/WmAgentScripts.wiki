@@ -16,6 +16,18 @@
 6. http://cms-gwmsmon.cern.ch/prodview//json/maxusedcpus
 > sixdays of every site
 
+7. http://cms-gwmsmon.cern.ch/prodview/json/T2_CH_CERN_HLT
+> HLT prod view used in equalizor
+
+8. http://cms-gwmsmon.cern.ch/prodview/json/historynew/highio720/%task
+> Checking high I/O. Used in equalizor
+
+9. http://cms-gwmsmon.cern.ch/prodview/json/historynew/memorycpu720/%s/success
+> Checking memory/cpu usage of a task. Used in equalizor
+
+10. http://cms-gwmsmon.cern.ch/prodview/json/historynew/percentileruntime720/%s
+> Checking run time for the task. Used in equalizor
+
 we also use , http://cms-gwmsmon.cern.ch/prodview/json/%s/summary for a lot of requests from the system. The function(def getGlideMon) is here - https://github.com/CMSCompOps/WmAgentScripts/blob/master/utils.py#L7145 which is being used by the equalizor module. https://github.com/CMSCompOps/WmAgentScripts/blob/master/Unified/equalizor.py
 
  
