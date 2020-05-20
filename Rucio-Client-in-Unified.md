@@ -27,6 +27,8 @@ client_x509_proxy = $X509_USER_PROXY
 request_retries = 3
 ```
 
+### vocms0277(testing machine) and vocms0275(integration machine) have rucio client installed as well which was used to test the code.
+
 ### Related PRs:
 
 1. [Rucio-Phedex Consistency Check](https://github.com/CMSCompOps/WmAgentScripts/pull/561)
