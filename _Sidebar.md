@@ -4,7 +4,7 @@ P&R wiki pages
 
 [Acron jobs](https://github.com/CMSCompOps/WmAgentScripts/wiki/acron-jobs)
 
-[Unified Manual Operations](https://github.com/CMSCompOps/WmAgentScripts/wiki/Unified-Manual-Operation-resources)
+[Assistance Manual Extra Operations](https://github.com/CMSCompOps/WmAgentScripts/wiki/Unified-Assistance-Manual-Operation-resources)
 
 [remove actions from wtc console](https://github.com/CMSCompOps/WmAgentScripts/wiki/Remove-action-from-wtc-console)
 
