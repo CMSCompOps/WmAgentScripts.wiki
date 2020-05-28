@@ -20,11 +20,12 @@ The json goes to the dictionary 'gwmsmon_prod_site_summary' in `utils.py`. This 
 
 5. http://cms-gwmsmon.cern.ch/totalview//json/site_summary
 > not used anymore
-
-https://github.com/CMSCompOps/WmAgentScripts/pull/567 remove this call from unified.
+> https://github.com/CMSCompOps/WmAgentScripts/pull/567 remove this call from unified.
 
 6. http://cms-gwmsmon.cern.ch/prodview//json/maxusedcpus
 > sixdays of every site
+
+The six days of every site is used from the dictionary `gwmsmon_prod_maxused` which is called in `fetch_glidein_info` function. This is used for site pledge and pressure calculations.
 
 7. http://cms-gwmsmon.cern.ch/prodview/json/T2_CH_CERN_HLT
 > HLT prod view used in equalizor
