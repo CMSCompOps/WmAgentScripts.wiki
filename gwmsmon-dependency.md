@@ -1,7 +1,7 @@
 1. https://cms-gwmsmon.cern.ch/poolview/json/totals
 > site name, OS, SINGULARITY, MaxCpus, MaxMemMB
 
-The json goes to `gwmsmon_totals` which is used by the function `fetch_glidein_info` in `utils.py`. The fetch_glidein_info` function is called inside `siteInfo` class.
+The json goes to `gwmsmon_totals` which is used by the function `fetch_glidein_info` in `utils.py`. The `fetch_glidein_info` function is called inside `siteInfo` class.
 
 2. https://cms-gwmsmon.cern.ch/poolview/json/summary
 > Name, TotalRunningJobs, TotalRunningCpus, MaxJobsRunning, TotalIdleJobs, TotalIdleCpus, Status
