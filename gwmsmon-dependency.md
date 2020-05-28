@@ -11,6 +11,8 @@ The json goes to dictionary `gwmsmon_pool` which is used by the function `poll`.
 3. http://cmsgwms-frontend-global.cern.ch/vofrontend/stage/mcore_siteinfo.json
 > has only site names that are used
 
+The json goes to the list `mcore_ready` in utils.py which is used by `siteInfo` class and the `getSiteWhiteList` function in `utils.py`. It is the list of sites which are ready for multicore.
+
 4. https://cms-gwmsmon.cern.ch/prodview//json/site_summary
 > CpusInUse, CpusPending
 
