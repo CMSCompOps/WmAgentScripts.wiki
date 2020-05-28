@@ -16,6 +16,8 @@ The json goes to the list `mcore_ready` in utils.py which is used by `siteInfo` 
 4. https://cms-gwmsmon.cern.ch/prodview//json/site_summary
 > CpusInUse, CpusPending
 
+The json goes to the dictionary 'gwmsmon_prod_site_summary' in `utils.py`. This dictionary is used by `fetch_glidein_info` to check the site pressure.  
+
 5. http://cms-gwmsmon.cern.ch/totalview//json/site_summary
 > not used anymore
 
