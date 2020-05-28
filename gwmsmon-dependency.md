@@ -29,7 +29,9 @@ The json goes to the dictionary 'gwmsmon_prod_site_summary' in `utils.py`. This 
 The six days of every site is used from the dictionary `gwmsmon_prod_maxused` which is called in `fetch_glidein_info` function. This is used for site pledge and pressure calculations.
 
 ### http://cms-gwmsmon.cern.ch/prodview/json/T2_CH_CERN_HLT
-> HLT prod view used in equalizor
+> HLT prod view used in equalizor.
+
+This json is used to calculate the total pending pressure at HLT.
 
 ### http://cms-gwmsmon.cern.ch/prodview/json/historynew/highio720/%task
 > Checking high I/O. Used in equalizor
