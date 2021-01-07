@@ -7,3 +7,7 @@ output LFNBases against a list of unmerged files (that were lost somewhere).
 It will print out the request name, its status and the LFN base path to the
 files missing.
 Note: you need to setup your grid proxy (X509_USER_PROXY) before running it
+
+### setCascadeStatus.py
+
+Script to set the WM status of a set of workflows. (I did not try to run it, but if it's running, then it might be useful)
