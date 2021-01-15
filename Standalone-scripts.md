@@ -66,6 +66,74 @@ Filters through the list of ACDC's that are in "completed" which ones have it's 
 
 To be reviewed
 
+### closeOutWorkflowsManual.py
+
+Close out a given list of workflows. It will search for any Resubmission requests 
+for which the given request is a parent and announce them too.
+    input arg: Text file with list of workflows.
+[Hasan]: I haven't run it, but, it could be helpful if it is running.
+
+### cleanBackfills.py & cleanBackfills.sh
+
+[Hasan]: I haven't run it, but, it could be helpful if it is running.
+
+### checkmem.sh 
+
+[Hasan]: I haven't run it, but, it could be helpful if it is running. Looks like it gives a snapshot of the memory usage in unified machines
+
+### changeSplittingWorkflow.py
+
+This script allows to change the splitting of a request, on a given task name
+```
+.. automodule:: WmAgentScripts.changeSplittingWorkflow
+
+.. program-output:: python ../WmAgentScripts/changeSplittingWorkflow.py -h
+```
+Note
+
+    The TASKPATH should be the full task path in which you want to change the splitting, i.e. StepOneProc, StepOne /StepOneProcMerge, Production, etc.
+    The TYPE is the algorithm for splitting.
+
+[Hasan]: I haven't run it, but, it could be helpful if it is running.
+
+### changePriorityWorkflow.py
+
+Changes priority of a workflow or a list of workflows
+
+[Hasan]: I haven't run it, but, it could be helpful if it is running.
+
+### campaignsConfiguration.py
+
+To be documented
+
+### campaignAPI.py
+
+To be documented
+
+### assign.py
+
+To be documented
+
+### announceWorkflows.py
+
+Announce a given list of workflows. It will search for any Resubmission requests 
+for which the given request is a parent and announce them too.
+    input arg: Text file with list of workflows.
+
+[Hasan]: I haven't run it, but, it could be helpful if it is running.
+
+### acdc.py
+
+In case the ACDC console is down, this could be handy
+
+### abortWorkflows.py & abortAndClone.py 
+
+Abort a given list of workflows
+This can be used when input workflows are in status: acquired or running open/closed
+    input arg: Text file with list of workflows.
+
+[Hasan]: I haven't run it, but, it could be helpful if it is running.
+
 
 
 
