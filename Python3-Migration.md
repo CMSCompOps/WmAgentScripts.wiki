@@ -1,5 +1,3 @@
-# Guidelines for environment setting
-
 ### Setup voms proxy (This will be done once)
 
 1. Get your grid certificate: https://ca.cern.ch/ca/
