@@ -3,9 +3,13 @@
 1. Get your grid certificate: https://ca.cern.ch/ca/
 
 2. Create *pem files for public-key authentication.
+
+On your local computer (Requires openssl) 
+```
 cd ~ # this moves to your home area 
 openssl pkcs12 -in myCert.p12 -out myPublicCert.pem -clcerts -nokeys # this creates: myPublicCert.pem 
-openssl pkcs12 -in myCert.p12 -out myPrivKey.pem -nocerts #this creates : myPrivKey.pem 
+openssl pkcs12 -in myCert.p12 -out myPrivKey.pem -nocerts #this creates : myPrivKey.pem
+``` 
 
 3. Go to lxplus
 
