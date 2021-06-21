@@ -50,7 +50,7 @@ Created proxy in /tmp/x509up_uXXXX.
 Your proxy is valid until Fri May 24 21:53:28 CEST 2019
 ```
 ```
-export X509_USER_PROXY=/tmp/x509up_uXXXX (Do not forget to change XXX part)
+export X509_USER_PROXY=/tmp/x509up_uXXXX # (Do not forget to change XXX part)
 ```
 
 ### Python3 testing procedure:
@@ -69,7 +69,7 @@ git checkout -b your-branch
 6. Do your awesome changes
 7. Test your changes
 ```
-pip install -e . (Install the current project in editable mode, so that your imports work properly)
+pip install -e . # (Install the current project in editable mode, so that your imports work properly)
 python path/to/your/test
 ```
 Example:
