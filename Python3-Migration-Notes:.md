@@ -1,0 +1,1 @@
+This page is intended to show the differences between old version of the code and the new one. 
