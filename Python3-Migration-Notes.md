@@ -5,15 +5,15 @@ Includes all functions from utils.py talking to the request manager.
 
 Python 2 | Python 3 | tested | notes
 :--- | :--- | :---: | :---
-`getWorkload` | `getWorkflowSchema` | :white_check_mark: | there is duplicated code in utils.workflowInfo (~line 3814) doing the same thing, in this case use try_cache=True if keeping the same behavior when migrating to Python 3
-`getWorkflowByCampaign` | `getWorkflowSchemaByCampaign` | :white_check_mark: |
-`getWorkflowByOutput` | `getWorkflowSchemaByOutput` | :white_check_mark: | changed endpoint from couchdb
-`getWorkflowById` | `getWorkflowSchemaByPrepId` | :white_check_mark: | changed endpoint from couchdb
-`getWorkflows` | `getWorkflowsByStatus` | :white_check_mark: |
-`getWorkflowsByName` | `getWorkflowSchemaByName` | :white_check_mark:|
-`getSchema` | `getSchema` | :white_check_mark: |
-`getReqmgrInfo`| `getReqmgrInfo` | :white_check_mark: |
-`getAgentConfig`| `getAgentConfig`| :x: |
-`getSplittingsNew` | `getSplittingsNew` | :white_check_mark: |
+`utils.py/getWorkload()` | `src/python/Services/ReqMgr/ReqMgrReader.getWorkflowSchema()` | :white_check_mark: | there is duplicated code in utils.py/workflowInfo.__init__() (~line 3814) doing the same thing, in this case use try_cache=True if keeping the same behavior when migrating to Python 3
+`utils.py/getWorkflowByCampaign()` | `src/python/Services/ReqMgr/ReqMgrReader.getWorkflowSchemaByCampaign()` | :white_check_mark: |
+`utils.py/getWorkflowByOutput()` | `src/python/Services/ReqMgr/ReqMgrReader.getWorkflowSchemaByOutput()` | :white_check_mark: | changed endpoint from couchdb
+`utils.py/getWorkflowById()` | `src/python/Services/ReqMgr/ReqMgrReader.getWorkflowSchemaByPrepId()` | :white_check_mark: | changed endpoint from couchdb
+`utils.py/getWorkflows()` | `src/python/Services/ReqMgr/ReqMgrReader.getWorkflowsByStatus()` | :white_check_mark: |
+`utils.py/getWorkflowsByName()` | `src/python/Services/ReqMgr/ReqMgrReader.getWorkflowSchemaByName()` | :white_check_mark:|
+`utils.py/workflowInfo.getSchema()` | `src/python/Services/ReqMgr/ReqMgrReader.getSchema()` | :white_check_mark: |
+`utils.py/getReqmgrInfo()`| `src/python/Services/ReqMgr/ReqMgrReader.getReqmgrInfo()` | :white_check_mark: |
+`utils.py/getAgentConfig()`| `src/python/Services/ReqMgr/ReqMgrReader.getAgentConfig()`| :x: |
+`utils.py/workflowInfo.getSplittingsNew()` | `src/python/Services/ReqMgr/ReqMgrReader.getSplittingsNew()` | :white_check_mark: |
 
 
