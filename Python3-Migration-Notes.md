@@ -5,7 +5,7 @@ Includes all functions from utils.py talking to the request manager.
 
 Python 2 | Python 3 | tested | notes
 :--- | :--- | :---: | :---
-`utils.py/getWorkload()` | `src/python/Services/ReqMgr/ReqMgrReader.getWorkflowSchema()` | :white_check_mark: | there is duplicated code in utils.py/workflowInfo.__init__() (~line 3814) doing the same thing, in this case use try_cache=True if keeping the same behavior when migrating to Python 3
+`utils.py/getWorkload()` | `src/python/Services/ReqMgr/ReqMgrReader.getWorkflowSchema()` | :white_check_mark: | there is duplicated code in utils.py/workflowInfo() (~line 3814) doing the same thing, in this case use try_cache=True if keeping the same behavior when migrating to Python 3
 `utils.py/getWorkflowByCampaign()` | `src/python/Services/ReqMgr/ReqMgrReader.getWorkflowSchemaByCampaign()` | :white_check_mark: |
 `utils.py/getWorkflowByOutput()` | `src/python/Services/ReqMgr/ReqMgrReader.getWorkflowSchemaByOutput()` | :white_check_mark: | changed endpoint from couchdb
 `utils.py/getWorkflowById()` | `src/python/Services/ReqMgr/ReqMgrReader.getWorkflowSchemaByPrepId()` | :white_check_mark: | changed endpoint from couchdb
