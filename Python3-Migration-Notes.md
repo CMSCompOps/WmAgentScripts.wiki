@@ -1,19 +1,36 @@
-This page is intended to show the differences between old version of the code and the new one.
+This page is intended to show the differences between the old version of the code and the new one.
 
-### ReqMgrReader
-Includes all functions from utils.py talking to the request manager.
+Note that all Python3 top levels are located in `src/python/`, this was omitted in the details for convenience.
+
+## Services
+
+### ReqMgr
+Includes all helper functions from `utils.py` talking to the request manager.
+<details><summary>Details</summary>
 
 Python 2 | Python 3 | tested | notes
 :--- | :--- | :---: | :---
-`utils.py/getAgentConfig()`| `src/python/Services/ReqMgr/ReqMgrReader.getAgentConfig()`| :x: |
-`utils.py/getReqmgrInfo()`| `src/python/Services/ReqMgr/ReqMgrReader.getReqmgrInfo()` | :white_check_mark: |
-`utils.py/getWorkload()` | `src/python/Services/ReqMgr/ReqMgrReader.getWorkflowSchema()` | :white_check_mark: | * there is duplicated code in utils.py/workflowInfo() (~line 3814) doing the same thing, use try_cache=True if keeping the same behavior
-`utils.py/getWorkflowByCampaign()` | `src/python/Services/ReqMgr/ReqMgrReader.getWorkflowSchemaByCampaign()` | :white_check_mark: |
-`utils.py/getWorkflowById()` | `src/python/Services/ReqMgr/ReqMgrReader.getWorkflowSchemaByPrepId()` | :white_check_mark: | * changed endpoint from couchdb, so dicts don't have the keys: _rev and _attachments
-`utils.py/getWorkflowByOutput()` | `src/python/Services/ReqMgr/ReqMgrReader.getWorkflowSchemaByOutput()` | :white_check_mark: | * changed endpoint from couchdb, so dicts don't have the keys: _rev and _attachments
-`utils.py/getWorkflows()` | `src/python/Services/ReqMgr/ReqMgrReader.getWorkflowsByStatus()` | :white_check_mark: |
-`utils.py/getWorkflowsByName()` | `src/python/Services/ReqMgr/ReqMgrReader.getWorkflowSchemaByName()` | :white_check_mark:|
-`utils.py/workflowInfo.getSplittingsNew()` | `src/python/Services/ReqMgr/ReqMgrReader.getSplittingsNew()` | :white_check_mark: |
-`utils.py/workflowInfo.getSchema()` | `src/python/Services/ReqMgr/ReqMgrReader.getWorkflowSchema()` | :white_check_mark: | * use drop_null=True and make_copy=True to get the same behavior
+`utils.py/getAgentConfig`| `Services/ReqMgr/ReqMgrReader.py/ReqMgrReader.getAgentConfig`| ❌ |
+`utils.py/getReqmgrInfo`| `Services/ReqMgr/ReqMgrReader.py/ReqMgrReader.getReqmgrInfo` | ✅ |
+`utils.py/getWorkflowByCampaign` | `Services/ReqMgr/ReqMgrReader.py/ReqMgrReader.getWorkflowsByCampaign` | ✅ |
+`utils.py/getWorkflowByName` | `Services/ReqMgr/ReqMgrReader.py/ReqMgrReader.getWorkflowsByNames` | ✅ |
+`utils.py/getWorkflowByOutput` | `Services/ReqMgr/ReqMgrReader.py/ReqMgrReader.getWorkflowsByOutput` | ✅ | * endpoint changed from CouchDB to the RESTful api
+`utils.py/getWorkflowById` | `Services/ReqMgr/ReqMgrReader.py/ReqMgrReader.getWorkflowsByPrepId` | ✅ | * endpoint changed from CouchDB to the RESTful api
+`utils.py/getWorkflows` | `Services/ReqMgr/ReqMgrReader.py/ReqMgrReader.getWorkflowsByStatus` | ✅ |
+`utils.py/getWorkload` | `Services/ReqMgr/ReqMgrReader.py/ReqMgrReader.getWorkflowSchema` | ✅ |
+`utils.py/workflowInfo.getSchema` | `Services/ReqMgr/ReqMgrReader.py/ReqMgrReader.getWorkflowSchema` | ✅ | * use makeCopy = True to keep the same behavior
+`utils.py/workflowInfo.getSplittingsNew` | `Services/ReqMgr/ReqMgrReader.py/ReqMgrReader.getSplittingsSchema` | ✅ | * only does the request, input args strip and allTasks are not included here but in the migration of workflowInfo
+</details>
+<br>
 
+## Utilities
+Includes all helper functions from `utils.py` that are used for authentication, configuration, etc.
+<details><summary>Details</summary>
 
+Python 2 | Python 3 | tested | notes
+:--- | :--- | :---: | :---
+`utils.py/make_x509_conn` | `Utilities/Authenticate.py/getX509Conn` | ❌ 
+`utils.py/unifiedConfiguration` | `Utilities/ConfigurationHandler.py/ConfigurationHandler` | ❌
+`utils.py/runWithRetries` | `Utilities/Decorators.py/runWithRetries` | ❌
+`utils.py/GET` | `Utilities/WebTools.py/getResponse` | ❌
+</details>
