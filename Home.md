@@ -1,6 +1,9 @@
 This is the home page for the CMS Production and Reprocessing team (P&R).
 Structured documentation will be added in series of wiki.
 
+### Documentation
+1. [ComOpsPR new page](https://cmspnr.docs.cern.ch/)
+
 ### Twiki links
 1. [CompOpsPR twiki page](https://twiki.cern.ch/twiki/bin/view/CMS/CompOpsProductionReprocessing)
 
